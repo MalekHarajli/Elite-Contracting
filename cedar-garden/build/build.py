@@ -23,8 +23,8 @@ OUT = pathlib.Path(__file__).resolve().parent.parent
 CONFIG = {
     "name": "Cedar Garden Restaurant",
     "site_url": "https://www.cedargardenscs.com",       # TODO: real domain
-    "phone_display": "(586) 000-0000",                  # TODO: real phone
-    "phone_tel": "+15860000000",                        # TODO: real phone, digits only
+    "phone_display": "(586) 778-5999",
+    "phone_tel": "+15867785999",
     "doordash_url": "https://www.doordash.com/search/store/cedar%20garden%20st%20clair%20shores/",  # TODO: exact store link
     "instagram_url": "",                                # TODO: add when the account is live
     "street": "23417 Greater Mack Ave",
@@ -198,7 +198,7 @@ def restaurant_ld():
         "logo": C["site_url"] + "/assets/logo.png",
         "image": C["site_url"] + "/assets/og-image.jpg",
         "telephone": C["phone_tel"],
-        "priceRange": "$$",
+        "priceRange": "$20–30",
         "servesCuisine": ["Lebanese", "Middle Eastern", "Mediterranean", "Arabic", "Greek", "Seafood", "Juice Bar"],
         "address": {
             "@type": "PostalAddress",
@@ -302,7 +302,7 @@ def page_home():
       <p class="lead">Charcoal-grilled kabobs, shawarma carved to order, hommous whipped daily and bread baked in house. The recipes haven't changed. Neither has the welcome.</p>
       <div class="stats">
         <div class="stat"><b>{C['years']}</b><span>Years in the Shores</span></div>
-        <div class="stat"><b>100+</b><span>House Dishes</span></div>
+        <div class="stat"><b>4.3★</b><span>500+ Google Reviews</span></div>
         <div class="stat"><b>Fresh</b><span>Daily, from Scratch</span></div>
       </div>
     </div>
