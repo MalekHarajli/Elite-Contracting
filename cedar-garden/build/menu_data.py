@@ -1,0 +1,160 @@
+# Cedar Garden menu. Each item: (name, price, description, options)
+# price: string like "11", or "" when the options carry the prices.
+# options: list of (label, price) or None. Label-only choices go in the description.
+# Variants (chicken / lamb / beef, hommous / baba, etc.) are merged into one line
+# with options so the menu reads short without dropping anything.
+
+MENU = [
+    {
+        "id": "soups", "title": "Home Style Soups",
+        "groups": [(None, [
+            ("Daily Soups", "", "Crushed lentil, whole lentil or chicken rice", [("Cup", "4"), ("Bowl", "5.50"), ("Quart", "13")]),
+        ])],
+    },
+    {
+        "id": "salads", "title": "Fresh Salads",
+        "groups": [(None, [
+            ("Fattoush", "", "A traditional salad mixed with toasted pita bread", [("Small", "8"), ("Full", "11")]),
+            ("Greek Fattoush", "", "Original fattoush with beets and feta", [("Small", "9"), ("Full", "12")]),
+            ("Greek Salad", "", "", [("Small", "9"), ("Full", "12")]),
+            ("Tabbouli", "", "Parsley, tomatoes, green onions and cracked wheat", [("Small", "6"), ("Full", "10")]),
+            ("Spinach Salad", "11", "", [("With feta", "12")]),
+            ("Caesar Salad", "11", "The best Caesar ever", None),
+            ("Red Cabbage Salad", "10", "", None),
+            ("Dinner Salad", "7.50", "", None),
+            ("Salad with Protein", "15", "Fattoush, spinach or Caesar topped with chicken or lamb shawarma. Spinach and Caesar also come with marinated shish tawook", None),
+        ])],
+    },
+    {
+        "id": "sandwiches", "title": "Sandwiches",
+        "note": "Rolled fresh in pita · $8 unless noted",
+        "groups": [("Vegetarian", [
+            ("Falafel", "8", "Chick pea and fava bean patties with vegetables and tahini, or wrapped with hommous & tabbouli", None),
+            ("Hommous or Baba Wrap", "8", "With salad, tabbouli or spinach", None),
+            ("Mjadra", "8", "Browned lentil and cracked wheat with tomatoes and onions", None),
+            ("Soyet", "8", "Cracked wheat, onions, tomatoes and green peppers", None),
+            ("Labne", "8", "Strained low-fat yogurt spread with tomatoes", None),
+            ("Vegetarian Grape Leaves", "8", "With baba or hommous", None),
+        ]),
+        ("Non Vegetarian", [
+            ("Shawarma", "8", "Chicken with pickles and garlic sauce, or lamb with onions, tomatoes, pickles and tahini. Also wrapped with salad", None),
+            ("Shish Tawook", "8", "Marinated, charbroiled chicken breast with garlic and pickles, or rolled with tabbouli", None),
+            ("Shish Kabob", "8", "Beef kabob with onions, tomatoes and pickles", None),
+            ("Shish Kafta", "8", "Ground lamb with onion and parsley, pickles, tomatoes and tahini", None),
+            ("Ghallaba", "8", "Lamb or chicken sautéed with mixed vegetables and rice", None),
+            ("Sojok", "8", "Spicy lamb and beef sausage with garlic, tomatoes and pickles", None),
+            ("Hashwi", "8", "Ground lamb sautéed with onions and spices", None),
+            ("Lamb Grape Leaves & Hommous", "8", "", None),
+            ("Cedar Burger", "12", "Choice ground beef charbroiled to order with lettuce, tomato, onion and fries", None),
+        ])],
+    },
+    {
+        "id": "traditional", "title": "Traditional Favorites",
+        "groups": [("Mezze & Vegetarian", [
+            ("Hommous", "", "Chick peas and tahini sauce", [("Sm.", "7.50"), ("Lg.", "11")]),
+            ("Baba Ghannooj", "", "Baked eggplant and tahini sauce", [("Sm.", "8"), ("Lg.", "11")]),
+            ("Tzatziki", "", "Our own creamy yogurt spread, cucumber and garlic", [("Sm.", "7.50"), ("Lg.", "11")]),
+            ("Starter Combo", "14", "Hommous, baba ghannooj, tabbouli and garlic sauce", None),
+            ("Hommous with Veggies", "15", "", None),
+            ("Falafel Plate", "12", "Vegetable patties with lettuce, tomatoes, pickles and tahini", None),
+            ("Foule", "12", "Boiled fava beans with lemon, garlic and olive oil", None),
+            ("Mjadra or Soyet", "16", "Browned lentils and cracked wheat with sautéed onions, or cracked wheat with tomatoes and peppers. Served with yogurt", None),
+            ("Vegetarian Stuffed Cabbage", "17", "Stuffed with vegetables and rice. Served with yogurt", None),
+            ("Vegetarian Grape Leaves", "12", "Stuffed with vegetables and rice", None),
+            ("Tomato or Lentil Kibbie", "13", "Cracked wheat with tomatoes or steamed lentil, onions, olive oil and herbs", None),
+            ("Cauliflower", "13", "Sautéed with onions and topped with tahini sauce", None),
+            ("Spinach Pie", "4", "", None),
+            ("Housemade Yogurt", "", "Low-fat", [("Cup", "3"), ("Bowl", "4")]),
+        ]),
+        ("From the Kitchen", [
+            ("Hommous with Meat", "", "Chicken breast tips or lamb tenders sautéed with almonds and herbs, piled over hommous", [("Chicken", "14"), ("Lamb", "15")]),
+            ("Kibbie", "", "Fried: lamb and onions in kibbie shells. Baked: layered and served with yogurt", [("Fried", "12"), ("Baked", "18")]),
+            ("Kibbie Nayee (Raw)", "14", "Lean, finely ground lamb with cracked wheat, herbs and spices", None),
+            ("Lamb Grape Leaves", "13", "Stuffed with ground lamb and rice. Served with yogurt", None),
+            ("Arayis", "14", "Ground lamb, pine nuts and tahini on charbroiled pita. With house fries", None),
+            ("Sojok", "14", "Spicy lamb and beef sausage", None),
+            ("Wing Dings or Tenders", "14", "Lightly battered wings or 5 tenders, with fries", [("BBQ wings", "15")]),
+        ])],
+    },
+    {
+        "id": "entrees", "title": "Entrées",
+        "note": "Served with soup or salad and rice or fries",
+        "groups": [("From the Grill", [
+            ("Lamb Chops", "33", "Five chops served with hommous or baba ghannooj", None),
+            ("Shish Kabob", "23", "Lamb or beef tenderloin, charbroiled with tomatoes, peppers and onions", None),
+            ("Shish Kafta", "21", "Ground lamb with parsley, onions and seasoning", None),
+            ("Shish Tawook", "20", "Chicken breast marinated in our special sauce", None),
+            ("Shish Combo", "24", "Shish kabob, shish tawook and shish kafta", None),
+            ("Shawarma Plate", "", "Slow-roasted and carved to order", [("Chicken", "20"), ("Lamb", "21"), ("Mixed", "22")]),
+            ("Deboned Chicken", "", "Marinated and charbroiled. All white meat +$1 half / +$2 whole", [("Half", "20"), ("Whole", "26")]),
+        ]),
+        ("House Specialties", [
+            ("Sautée", "20", "Lamb, beef or chicken sautéed with jalapeños and spices, or with mushrooms. With hommous or baba", None),
+            ("Beeftake", "23", "Beef tenderloin thinly sliced and sautéed with herbs and spices", None),
+            ("Ghallaba", "", "Sautéed with vegetables and seasonings", [("Vegetarian", "20"), ("Lamb, beef or chicken", "22"), ("Over hommous", "25")]),
+            ("Hommous or Baba with Meat", "", "Chicken tips or lamb tenders sautéed with almonds and herbs", [("Hommous & chicken", "20"), ("Hommous or baba & lamb", "21")]),
+            ("Shawarma over Hommous or Baba", "20", "Your choice of lamb or chicken shawarma", None),
+            ("Lamb Combo", "20", "Shish kafta, fried kibbie, meat pie and grape leaves", None),
+            ("Veggie Combo", "20", "Tabbouli, vegetarian grape leaves, spinach pie and hommous", None),
+            ("Lamb and Lima", "17", "Lima beans and tender lamb in seasoned tomato sauce. A traditional Lebanese dinner", None),
+            ("Kibbie with Hashwi", "25", "Raw kibbie topped with sautéed lamb and onions", None),
+            ("Chicken Liver", "20", "Sautéed with onions, jalapeños and lemon", None),
+        ])],
+    },
+    {
+        "id": "seafood", "title": "From the Sea",
+        "note": "Served with soup or salad and rice or fries",
+        "groups": [(None, [
+            ("Seafood Kabob", "", "Marinated and charbroiled. With hommous or baba", [("Shrimp", "23"), ("Swordfish", "24")]),
+            ("Shrimp Sautée", "23", "Garlic and lemon, scampi style with scallions and tomatoes, or with mushrooms", None),
+            ("Seafood Ghallaba", "24", "Shrimp, swordfish or salmon sautéed with assorted vegetables", None),
+            ("Swordfish Sautée", "24", "Sautéed with mushrooms", None),
+            ("Fried Shrimp Dinner", "20", "", None),
+            ("Fish & Chips", "20", "Lightly battered cod with fries and homemade tartar sauce", None),
+        ])],
+    },
+    {
+        "id": "combinations", "title": "Special Combinations",
+        "note": "Made for sharing · served with rice or fries and soups or salads",
+        "groups": [(None, [
+            ("Feast for Four", "150", "Feeds 6–8. Tabbouli, hommous, baba, 4 falafel, 2 kabob, 4 tawook, 4 kafta, ghallaba and 4 lamb chops", None),
+            ("Sampler Plate", "46", "Hommous, baba, tabbouli, 2 falafel, 2 lamb grape leaves, chicken & lamb shawarma, 1 tawook, 1 kafta", None),
+            ("Shish Combo for Two", "38", "1 kabob, 2 tawook and 2 kafta", None),
+            ("Cedar Garden Platter", "35", "Kabob, tawook, kafta, fried kibbie, 2 falafel and 2 grape leaves", None),
+            ("Vegetarian Combo for Two", "35", "Tabbouli, hommous, baba, 2 falafel, 2 grape leaves, 2 stuffed cabbage, soyet and mjadra", None),
+        ])],
+    },
+    {
+        "id": "sides", "title": "Sides, Kids & Dessert",
+        "groups": [("Sides", [
+            ("Fries", "5", "French fries or fresh-cut house fries", None),
+            ("Side of Rice", "5", "", None),
+            ("Sautéed Mushrooms or Charbroiled Vegetables", "6", "", None),
+            ("Puffy Bread", "3", "Baked in house · half dozen", None),
+            ("Garlic Spread", "", "", [("Side", "2"), ("8 oz", "4"), ("12 oz", "6")]),
+            ("Feta Cheese", "2", "", None),
+        ]),
+        ("Kids · with fries", [
+            ("Tenders or Wing Dings", "10", "3 chicken tenders or 5 wing dings", None),
+            ("Grilled Cheese", "8", "", None),
+        ]),
+        ("Dessert", [
+            ("Baklava", "2.50", "Two pieces", None),
+            ("Rice Pudding", "4", "", None),
+        ])],
+    },
+    {
+        "id": "juice", "title": "Juice Bar & Drinks",
+        "note": "Freshly squeezed to order · Quart $12 · Add protein $1",
+        "groups": [(None, [
+            ("Fresh Juice", "5.50", "Carrot, apple, orange, fresh lemonade, or exotic mango or guava", None),
+            ("Juice Combinations", "5.50", "Carrot with apple, celery, beet or spinach · Carrot, orange, apple & beet · Carrot, celery & spinach · Carrot, beet & cucumber", None),
+            ("Smoothies", "5.50", "Carrot, celery or milk with banana and honey · Mango or guava with banana, strawberry and honey", None),
+            ("Turkish Coffee", "", "", [("Half pot", "6"), ("Whole pot", "8")]),
+            ("Coffee or Tea", "2.50", "", None),
+            ("Iced Tea", "3", "", None),
+            ("Soft Drink", "2.50", "", None),
+            ("Milk", "2", "", None),
+        ])],
+    },
+]
