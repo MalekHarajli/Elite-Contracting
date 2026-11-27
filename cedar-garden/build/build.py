@@ -34,7 +34,7 @@ CONFIG = {
     "years": "30+",
     # TODO: real hours. Leave the list empty to show "Call for today's hours".
     # Example: ("Mon – Thu", "11:00 AM – 9:00 PM", "Mo-Th 11:00-21:00")
-    "hours": [],
+    "hours": [("Every Day", "11:00 AM – 9:00 PM", "Mo-Su 11:00-21:00")],
 }
 
 C = CONFIG

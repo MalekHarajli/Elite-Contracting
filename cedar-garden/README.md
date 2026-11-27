@@ -20,7 +20,6 @@ python3 cedar-garden/build/build.py
 ### Still to fill in (marked `TODO`)
 - `doordash_url`: the exact DoorDash store link (currently a DoorDash search)
 - `instagram_url`: once the account exists (the icon shows now and links nowhere until this is set)
-- `hours`: opening hours (until they're added, the site shows "Call for today's hours")
 - `site_url`: the real domain (used for canonical links, sitemap and Google structured data)
 
 ### Photos
