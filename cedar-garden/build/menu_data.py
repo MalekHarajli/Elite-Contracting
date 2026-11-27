@@ -78,7 +78,7 @@ MENU = [
             ("Hashwi Plate", "20", "Ground lamb sautéed with onions and spices", None),
             ("Arayis", "15", "Ground lamb, pine nuts and tahini on charbroiled pita. With house fries", None),
             ("Sojok", "15", "Spicy lamb and beef sausage", None),
-            ("Wing Dings or Tenders", "15", "Lightly battered wings (plain or BBQ) or 5 tenders, with fries", None),
+            ("Wing Dings or Tenders", "15", "Lightly battered wings or 5 tenders, with fries", [("BBQ wings", "16")]),
         ])],
     },
     {
@@ -162,8 +162,8 @@ MENU = [
         "id": "juice", "title": "Juice Bar & Drinks",
         "note": "Freshly squeezed to order · Add protein $1",
         "groups": [(None, [
-            ("Fresh Juice", "5.50", "Carrot, apple, orange, fresh lemonade, or exotic mango or guava", None),
-            ("Juice Combinations", "",  "Carrot with apple, celery, beet or spinach · Carrot, orange, apple & beet · Carrot, celery & spinach (potassium broth) · Carrot, beet & cucumber", [("Glass", "6.50"), ("Quart", "14")]),
+            ("Fresh Juice", "", "Carrot, apple, orange, fresh lemonade, or exotic mango or guava", [("Glass", "6.50"), ("Quart", "14")]),
+            ("Juice Combinations", "",  "Carrot with apple, celery, beet, spinach or romaine · Carrot, orange, apple & beet · Carrot, celery & spinach (potassium broth) · Carrot, beet & cucumber", [("Glass", "6.50"), ("Quart", "14")]),
             ("Smoothies", "", "Carrot, celery or milk with banana and honey · Mango or guava with banana, strawberry and honey", [("Glass", "6.50"), ("Quart", "14")]),
             ("Turkish Coffee", "", "", [("Half pot", "6"), ("Whole pot", "8")]),
             ("Coffee or Tea", "2.50", "", None),
