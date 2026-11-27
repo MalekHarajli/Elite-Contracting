@@ -122,11 +122,11 @@ MENU = [
         "id": "combinations", "title": "Special Combinations",
         "note": "Made for sharing · served with rice or fries and soups or salads",
         "groups": [(None, [
-            ("Feast for Four", "150", "Feeds 6–8. Tabbouli, hommous, baba, 4 falafel, 2 kabob, 4 tawook, 4 kafta, ghallaba and 4 lamb chops", None),
-            ("Sampler Plate", "46", "Hommous, baba, tabbouli, 2 falafel, 2 lamb grape leaves, chicken & lamb shawarma, 1 tawook, 1 kafta", None),
-            ("Shish Combo for Two", "38", "1 kabob, 2 tawook and 2 kafta", None),
-            ("Cedar Garden Platter", "35", "Kabob, tawook, kafta, fried kibbie, 2 falafel and 2 grape leaves", None),
-            ("Vegetarian Combo for Two", "35", "Tabbouli, hommous, baba, 2 falafel, 2 grape leaves, 2 stuffed cabbage, soyet and mjadra", None),
+            ("Feast for Four", "165", "Feeds 6–8. Tabbouli, hommous, baba, 4 falafel, 2 kabob, 4 tawook, 4 kafta, ghallaba and 4 lamb chops", None),
+            ("Sampler Plate", "50", "Hommous, baba, tabbouli, 2 falafel, 2 lamb grape leaves, chicken & lamb shawarma, 1 tawook, 1 kafta", None),
+            ("Shish Combo for Two", "42", "1 kabob, 2 tawook and 2 kafta", None),
+            ("Cedar Garden Platter", "38", "Kabob, tawook, kafta, fried kibbie, 2 falafel and 2 grape leaves", None),
+            ("Vegetarian Combo for Two", "38", "Tabbouli, hommous, baba, 2 falafel, 2 grape leaves, 2 stuffed cabbage, soyet and mjadra", None),
         ])],
     },
     {
