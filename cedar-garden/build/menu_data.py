@@ -8,7 +8,7 @@ MENU = [
     {
         "id": "soups", "title": "Home Style Soups",
         "groups": [(None, [
-            ("Daily Soups", "", "Crushed lentil, whole lentil or chicken rice", [("Cup", "4"), ("Bowl", "5.50"), ("Quart", "13")]),
+            ("Daily Soups", "", "Crushed lentil, whole lentil or chicken rice", [("Cup", "4.50"), ("Bowl", "6"), ("Quart", "14")]),
         ])],
     },
     {
@@ -140,11 +140,12 @@ MENU = [
             ("Garlic Spread", "", "", [("Side", "2"), ("Cup", "4"), ("Bowl", "6")]),
             ("House Dressing", "", "", [("Side", "1.25"), ("Cup", "4"), ("Bowl", "6"), ("Quart", "15"), ("Oil-free quart", "18")]),
             ("Turnips & Pickles", "2.50", "", None),
-            ("Feta Cheese", "2", "", None),
+            ("Feta Cheese", "1", "", None),
             ("Side of Tahini or Ranch", "1.50", "", None),
         ]),
         ("Add to Any Plate", [
             ("Extra Lamb Chop", "7", "", None),
+            ("Add Protein", "", "Top any salad or plate", [("Chicken breast", "5"), ("Chicken shawarma", "5"), ("Lamb shawarma", "6")]),
             ("Extra Skewer", "", "", [("Kafta", "8"), ("Tawook", "10"), ("Kabob", "12")]),
             ("Shrimp", "1.50", "Per piece", None),
         ]),
